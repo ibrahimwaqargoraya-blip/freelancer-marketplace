@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="Find your next creative partner. Meet independent designers, developers, writers, and strategists on Crafted.">
+  <title>Crafted — Find your people</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Crafted home"><span class="brand-mark">c</span>crafted<span class="brand-period">.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#talent">Find talent</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#stories">Stories</a>
+      <div class="nav-actions"><a class="login-link" href="mailto:hello@crafted.example?subject=Sign%20in">Log in</a><a class="button button-dark button-small" href="mailto:hello@crafted.example?subject=Join%20Crafted">Join as a freelancer <span aria-hidden="true">↗</span></a></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero page-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> GOOD WORK STARTS WITH GOOD PEOPLE</p>
+        <h1>Make room<br>for <span class="serif-word">great</span> work.</h1>
+        <p class="hero-intro">A little less scrolling. A lot more making. Meet the independent creatives who make your next big idea happen.</p>
+        <form class="search-box" id="search-form" role="search">
+          <label class="sr-only" for="talent-search">Search freelancers by name or skill</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="talent-search" type="search" placeholder="Try “brand designer” or “Maya”" autocomplete="off">
+          <button class="button button-orange" type="submit">Find your person <span aria-hidden="true">→</span></button>
+        </form>
+        <div class="popular-searches"><span>Popular:</span><button type="button" data-search="brand design">Brand design</button><button type="button" data-search="web development">Web development</button><button type="button" data-search="writing">Writing</button></div>
+        <div class="hero-proof"><div class="proof-avatars" aria-hidden="true"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt=""><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=80" alt=""><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=80&q=80" alt=""><span>+</span></div><p><strong>2,400+</strong> creatives doing their thing</p></div>
+      </div>
+      <div class="hero-art" aria-label="A creative workspace and featured freelancer">
+        <div class="hero-photo photo-main"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85" alt="Freelance creative smiling in a sunny studio"><div class="photo-label"><span class="online-dot"></span><span><strong>Meet Maya</strong><small>Brand designer · Brooklyn, NY</small></span><span class="label-arrow" aria-hidden="true">↗</span></div></div>
+        <div class="hero-photo photo-detail"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=600&q=85" alt="Bright, plant-filled creative studio"></div>
+        <div class="floating-note"><span class="note-spark" aria-hidden="true">✳</span><span>Good people.<br><strong>Great things.</strong></span></div>
+        <div class="hero-stamp" aria-hidden="true">MADE<br>TO MAKE<br><span>✳</span></div>
+      </div>
+    </section>
+
+    <section class="trust-bar page-wrap" aria-label="Trusted by independent teams"><p>For the people behind</p><div class="trust-logos"><span>northstar<span class="logo-star">✳</span></span><span class="trust-serif">sunday studio</span><span class="trust-mono">KIN + CO.</span><span class="trust-serif trust-italic">goodwell</span><span class="trust-spaced">FIELDNOTES</span></div></section>
+
+    <section class="talent-section section-wrap" id="talent">
+      <div class="section-heading"><div><p class="eyebrow">A GOOD PLACE TO START</p><h2>Find your kind<br>of <span class="serif-word">creative.</span></h2></div><a class="text-link desktop-link" href="mailto:hello@crafted.example?subject=Browse%20all%20freelancers">See everyone <span aria-hidden="true">↗</span></a></div>
+      <div class="filter-row" role="group" aria-label="Filter freelancers by category"><button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">Everyone <span>08</span></button><button class="filter-chip" type="button" data-filter="design" aria-pressed="false">Design</button><button class="filter-chip" type="button" data-filter="development" aria-pressed="false">Development</button><button class="filter-chip" type="button" data-filter="writing" aria-pressed="false">Writing</button><button class="filter-chip" type="button" data-filter="strategy" aria-pressed="false">Strategy</button><p class="results-count" id="results-count" aria-live="polite">8 independent creatives</p></div>
+      <div class="talent-grid" id="talent-grid">
+        <article class="talent-card" data-category="design" data-search="maya chen brand designer identity branding design brooklyn"><div class="profile-top"><img class="profile-photo" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=240&q=85" alt="Maya Chen"><button class="save-button" type="button" aria-label="Save Maya Chen" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="profile-meta"><div><h3>Maya Chen</h3><p>Brand designer</p></div><span class="rating">★ 4.9</span></div><div class="skill-tags"><span>Identity</span><span>Art direction</span></div><div class="card-bottom"><span>Brooklyn, NY</span><span class="rate">$85 <small>/ hr</small></span></div></article>
+        <article class="talent-card" data-category="development" data-search="leo martin full stack developer web development react san francisco"><div class="profile-top"><img class="profile-photo" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=240&q=85" alt="Leo Martin"><button class="save-button" type="button" aria-label="Save Leo Martin" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="profile-meta"><div><h3>Leo Martin</h3><p>Full-stack developer</p></div><span class="rating">★ 5.0</span></div><div class="skill-tags"><span>Web apps</span><span>React</span></div><div class="card-bottom"><span>San Francisco, CA</span><span class="rate">$110 <small>/ hr</small></span></div></article>
+        <article class="talent-card" data-category="writing" data-search="amara okafor copywriter writer content strategy brooklyn"><div class="profile-top"><img class="profile-photo" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=240&q=85" alt="Amara Okafor"><button class="save-button" type="button" aria-label="Save Amara Okafor" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="profile-meta"><div><h3>Amara Okafor</h3><p>Copywriter</p></div><span class="rating">★ 4.9</span></div><div class="skill-tags"><span>Brand voice</span><span>Web copy</span></div><div class="card-bottom"><span>Brooklyn, NY</span><span class="rate">$75 <small>/ hr</small></span></div></article>
+        <article class="talent-card" data-category="design" data-search="noah williams product designer ui ux product design austin"><div class="profile-top"><img class="profile-photo" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=240&q=85" alt="Noah Williams"><button class="save-button" type="button" aria-label="Save Noah Williams" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="profile-meta"><div><h3>Noah Williams</h3><p>Product designer</p></div><span class="rating">★ 4.8</span></div><div class="skill-tags"><span>UI / UX</span><span>Prototyping</span></div><div class="card-bottom"><span>Austin, TX</span><span class="rate">$95 <small>/ hr</small></span></div></article>
+        <article class="talent-card" data-category="strategy" data-search="sophie dubois marketing strategist strategy growth paris"><div class="profile-top"><img class="profile-photo" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=240&q=85" alt="Sophie Dubois"><button class="save-button" type="button" aria-label="Save Sophie Dubois" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="profile-meta"><div><h3>Sophie Dubois</h3><p>Marketing strategist</p></div><span class="rating">★ 5.0</span></div><div class="skill-tags"><span>Go-to-market</span><span>Growth</span></div><div class="card-bottom"><span>Paris, France</span><span class="rate">$120 <small>/ hr</small></span></div></article>
+        <article class="talent-card" data-category="development" data-search="ethan kim webflow developer web development no-code los angeles"><div class="profile-top"><img class="profile-photo" src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?auto=format&fit=crop&w=240&q=85" alt="Ethan Kim"><button class="save-button" type="button" aria-label="Save Ethan Kim" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="profile-meta"><div><h3>Ethan Kim</h3><p>Webflow developer</p></div><span class="rating">★ 4.9</span></div><div class="skill-tags"><span>Webflow</span><span>No-code</span></div><div class="card-bottom"><span>Los Angeles, CA</span><span class="rate">$90 <small>/ hr</small></span></div></article>
+        <article class="talent-card" data-category="writing" data-search="jules parker content writer editor writing storytelling london"><div class="profile-top"><img class="profile-photo" src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=240&q=85" alt="Jules Parker"><button class="save-button" type="button" aria-label="Save Jules Parker" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="profile-meta"><div><h3>Jules Parker</h3><p>Content writer</p></div><span class="rating">★ 4.8</span></div><div class="skill-tags"><span>Editorial</span><span>SEO</span></div><div class="card-bottom"><span>London, UK</span><span class="rate">$70 <small>/ hr</small></span></div></article>
+        <article class="talent-card" data-category="design" data-search="imani johnson illustrator illustration art direction atlanta"><div class="profile-top"><img class="profile-photo" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=240&q=85" alt="Imani Johnson"><button class="save-button" type="button" aria-label="Save Imani Johnson" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="profile-meta"><div><h3>Imani Johnson</h3><p>Illustrator</p></div><span class="rating">★ 5.0</span></div><div class="skill-tags"><span>Illustration</span><span>Packaging</span></div><div class="card-bottom"><span>Atlanta, GA</span><span class="rate">$80 <small>/ hr</small></span></div></article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No creatives match that search yet. Try another name or skill.</p>
+      <a class="text-link mobile-link" href="mailto:hello@crafted.example?subject=Browse%20all%20freelancers">See everyone <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="how-section" id="how-it-works"><div class="section-wrap how-inner"><div class="how-heading"><p class="eyebrow">SIMPLE BY DESIGN</p><h2>Less middle.<br>More <span class="serif-word">making.</span></h2><p>Good work happens when the busywork gets out of the way. Here's how we keep it easy.</p></div><div class="steps"><article class="step"><span class="step-number">01</span><div><h3>Find your fit</h3><p>Explore thoughtful profiles from independent creatives who care about their craft.</p></div><span class="step-icon" aria-hidden="true">⌕</span></article><article class="step"><span class="step-number">02</span><div><h3>Start a conversation</h3><p>Tell them what you're dreaming up. Align on the scope, timeline, and budget together.</p></div><span class="step-icon" aria-hidden="true">↗</span></article><article class="step"><span class="step-number">03</span><div><h3>Make good things</h3><p>Work directly with your person, keep the collaboration human, and make it happen.</p></div><span class="step-icon" aria-hidden="true">✳</span></article></div></div></section>
+
+    <section class="quote-section section-wrap" id="stories"><div class="quote-mark" aria-hidden="true">“</div><blockquote>We found the designer who just <em>got it.</em> Three weeks later, our whole brand felt like us.</blockquote><div class="quote-person"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=120&q=80" alt=""><span><strong>Riley & the Sunday team</strong><small>A small team with a big idea</small></span></div></section>
+
+    <section class="cta-section"><div class="cta-inner"><div><p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p><h2>Good work is<br><span class="serif-word">out there.</span></h2></div><a class="button button-light" href="mailto:hello@crafted.example?subject=Find%20a%20freelancer">Go find your person <span aria-hidden="true">↗</span></a><span class="cta-star" aria-hidden="true">✳</span></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">c</span>crafted<span class="brand-period">.</span></a><p>Good people make good work.</p><div class="footer-links"><a href="#talent">Find talent</a><a href="#how-it-works">How it works</a><a href="mailto:hello@crafted.example">Say hello</a></div><small>© <span id="year"></span> Crafted. Made for the makers.</small></footer>
+</body>
+</html>
